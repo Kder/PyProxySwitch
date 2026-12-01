@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=77.0.0", "setuptools-scm>=8.0", "wheel"]
+requires = ["setuptools>=84.1.0", "setuptools-scm>=8.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -41,7 +41,7 @@ dev = [
     "pytest-qt>=4.2.0",
     "mypy>=1.0.0",
     "ruff>=0.3.0",
-    "black>=24.0.0",
+    "black>=26.10.1",
     "pre-commit>=3.6.0",
     "setuptools-scm>=8.0",
 ]
