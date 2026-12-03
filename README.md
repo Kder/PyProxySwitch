@@ -34,7 +34,7 @@ pipx install PyProxySwitch
 pip install git+https://github.com/Kder/PyProxySwitch.git
 ```
 
-安装后运行 `pyproxyswitch` 启动图形界面。目前尚未提供无头 CLI。
+安装后运行 `pyproxyswitch` 启动图形界面，也可通过命令行管理代理并启动本地监听。示例见[官网的命令行使用](http://pyproxyswitch.kder.info/documentation/usage.html#cli)。
 
 # 卸载
 

@@ -34,8 +34,9 @@ You can also install directly from the repository:
 
     pip install git+https://github.com/Kder/PyProxySwitch.git
 
-After installation, run `pyproxyswitch` for the GUI. A headless CLI is not
-currently provided.
+After installation, run `pyproxyswitch` for the GUI. The CLI can manage proxies
+and run the local listener in the foreground. See the command-line examples:
+http://pyproxyswitch.kder.info/documentation/usage.html#cli
 
 Uninstallation
 ==============
